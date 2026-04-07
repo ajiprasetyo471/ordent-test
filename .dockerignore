@@ -1,0 +1,8 @@
+node_modules
+dist
+.storybook
+cypress
+*.md
+.git
+.gitignore
+.vscode
